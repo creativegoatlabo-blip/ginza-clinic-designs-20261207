@@ -1,0 +1,35 @@
+@font-face {
+  font-family: "Ginza Gothic";
+  src: url("font/zen500.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --night: #111925;
+  --deep: #0c121a;
+  --ink: #15212d;
+  --ice: #f1f5f7;
+  --paper: #fbfcfd;
+  --mist: #e3ebf1;
+  --steel: #a7b7c6;
+  --slate: #586b7b;
+  --line: #bfccd5;
+  --dark-line: #455360;
+  --iris: #405cc6;
+  --glow: #b5c7ff;
+  --portrait-blue: #738ba2;
+  --overlay: #0c152baf;
+  --white: #fff;
+  --focus: #7899fa;
+  --face:
+    "Ginza Gothic", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic",
+    "Meiryo", sans-serif;
+  --body:
+    "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Meiryo",
+    sans-serif;
+  --latin: "Helvetica Neue", Arial, sans-serif;
+  --edge: clamp(25px, 5.05vw, 100px);
+  --bar: 67px;
+  --ease: cubic-bezier(0.17, 0.72, 0.22, 1);
+}
